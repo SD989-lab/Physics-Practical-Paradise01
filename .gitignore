@@ -1,0 +1,6 @@
+.physics_lab_data/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
